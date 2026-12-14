@@ -1,3 +1,3 @@
 import app
 app.dang_ky("L01", "A")
-print(app.xem_lop())
+print(app.chuyen_lop("A", "L01", "L02"))
